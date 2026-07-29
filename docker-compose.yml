@@ -1,0 +1,16 @@
+services:
+  clinical-dashboard-web:
+    container_name: clinical-dashboard-web
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    # Le indicamos al contenedor cómo resolver la IP de tu Windows (Host)
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    environment:
+      - NODE_ENV=production
+      # En caso de que el servidor Next.js intente consultar la API del lado del servidor (SSR)
+      - NEXT_PUBLIC_API_BASE=http://172.20.12.23:8002/api/v1
+    restart: always

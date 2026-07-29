@@ -1,0 +1,67 @@
+# =========================================================================
+# 1. Archivos internos de V0 Sandbox (Esenciales para tu entorno actual)
+# =========================================================================
+__v0_runtime_loader.js
+__v0_devtools.tsx
+__v0_jsx-dev-runtime.ts
+.snowflake/
+.v0-trash/
+.vercel/
+
+# =========================================================================
+# 2. Dependencias y compilaciones locales (Node / Next.js)
+# =========================================================================
+node_modules/
+.next/
+out/
+build/
+dist/
+
+# =========================================================================
+# 3. Variables de entorno (Secretos, tokens y credenciales)
+# =========================================================================
+# Ignoramos todas las variaciones locales para evitar filtrar claves API privadas
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env*.local
+
+# =========================================================================
+# 4. Logs de errores y diagnósticos (Depuración)
+# =========================================================================
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# =========================================================================
+# 5. Archivos del Sistema Operativo y Editores
+# =========================================================================
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+ehthumbs.db
+Thumbs.db
+
+# IDEs y Editores de código (VS Code, WebStorm)
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# =========================================================================
+# 6. TypeScript
+# =========================================================================
+# Archivos de caché de compilación de TypeScript
+*.tsbuildinfo
